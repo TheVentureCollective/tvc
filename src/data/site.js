@@ -349,22 +349,12 @@ export default {
       "url": "https://www.joinviolet.com/"
     },
     {
-      "name": "Hale",
-      "logo": "hale",
-      "ratio": 3.22,
-      "desc": "Tackling nicotine addiction by gradually weaning people off the substance.",
-      "sector": "Healthcare & Applied Bio",
+      "name": "Atum Works",
+      "logo": "",
+      "desc": "Building the world's first scalable 3D lithography foundry.",
+      "sector": "Industrial & Advanced Manufacturing",
       "tag": "",
-      "url": "https://www.tryhale.com/"
-    },
-    {
-      "name": "Helaxy",
-      "logo": "helaxy",
-      "ratio": 2.32,
-      "desc": "Automating library prep to bring next-gen sequencing to the point of care.",
-      "sector": "Healthcare & Applied Bio",
-      "tag": "",
-      "url": "https://helaxy.com/"
+      "url": "https://atum.works/"
     },
     {
       "name": "HelixNano",
