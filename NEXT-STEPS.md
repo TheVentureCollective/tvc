@@ -1,6 +1,6 @@
 # TVC site: status and next steps
 
-Last updated: 8 Oct 2026
+Last updated: 22 Dec 2026
 
 Key dates: all content in by **Fri 3 Oct**, launch **Fri 10 Oct**, handover to Cat Middleton **Mon 13 Oct**.
 
@@ -27,6 +27,7 @@ The site runs at http://localhost:4321. To continue with Claude Code, open it in
 - Netlify Forms contact form with sending, sent and error states.
 - 5 Oct, from Cat's email: Terrion added to the Portfolio page (not the Home snapshot), after Gravitics. Photos added for Nicole (team), Colin and Pedro (founder quotes). Nicole's and Colin's photos were found by Lisa and aren't approved by Cat yet. Footer LinkedIn checked (`/company/hellotvc`).
 - Extras: images compressed (15 MB to 2.2 MB), favicon, link-preview tags, canonical URLs, skip link, keyboard focus styles, 404 page.
+- 22 Dec: ICYMI now features the Forbes article on the Unnatural Products exit, with a general partners group photo (`public/assets/news/general-partners.jpg`). Power100 moved into the news list. To change the featured story, replace `lead` in `src/data/site.js` and move the old one into `news`.
 - `netlify.toml` holds the build settings, so nothing needs configuring in Netlify.
 
 ## The plan
