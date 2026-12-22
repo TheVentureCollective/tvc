@@ -891,13 +891,11 @@ export default {
   ],
   "homeNews": [
     {
-      "source": "LinkedIn",
-      "img": "/assets/news/power100.jpeg",
-      "fit": "contain",
-      "bg": "#FFFFFF",
-      "title": "TVC named a 2026 Power100 Asset Manager",
-      "body": "Blueprint Capital Advisors recognized The Venture Collective among its 2026 Power100 Asset Managers honorees.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437842675678199808"
+      "source": "Forbes",
+      "img": "/assets/news/general-partners.jpg",
+      "title": "Pharma partner turned buyer hands The Venture Collective an early exit",
+      "body": "Eight months after TVC led Unnatural Products' $45M Series B, argenx agreed to buy the biotech for $550M upfront and up to $1.15B in total.",
+      "url": "https://www.forbes.com/sites/geristengel/2026/12/07/pharma-partner-turned-buyer-hands-the-venture-collective-an-early-exit/"
     },
     {
       "source": "TS2",
