@@ -914,16 +914,14 @@ export default {
       "url": "https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/"
     }
   ],
-  // ICYMI page: the big story at the top. Kept on Power100 on purpose; newer stories go in "news" below.
+  // ICYMI page: the big story at the top. When a new one replaces it, move the old one into "news" below.
   "lead": {
-    "source": "LinkedIn",
-    "date": "Mar 2026",
-    "img": "/assets/news/power100.jpeg",
-    "fit": "contain",
-    "bg": "#FFFFFF",
-    "title": "TVC named a 2026 Power100 Asset Manager",
-    "body": "Blueprint Capital Advisors recognized The Venture Collective among its 2026 Power100 Asset Managers honorees.",
-    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437842675678199808"
+    "source": "Forbes",
+    "date": "Dec 2026",
+    "img": "/assets/news/general-partners.jpg",
+    "title": "Pharma partner turned buyer hands The Venture Collective an early exit",
+    "body": "Eight months after TVC led Unnatural Products' $45M Series B, argenx agreed to buy the biotech for $550M upfront and up to $1.15B in total.",
+    "url": "https://www.forbes.com/sites/geristengel/2026/12/07/pharma-partner-turned-buyer-hands-the-venture-collective-an-early-exit/"
   },
   "news": [
     {
@@ -995,6 +993,13 @@ export default {
       "title": "Scaling toward a million-qubit machine",
       "body": "A modular trapped-ion architecture targeting fault-tolerant scale.",
       "url": "https://universalquantum.com/"
+    },
+    {
+      "date": "Mar 2026",
+      "source": "LinkedIn",
+      "title": "TVC named a 2026 Power100 Asset Manager",
+      "body": "Blueprint Capital Advisors recognized The Venture Collective among its 2026 Power100 Asset Managers honorees.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437842675678199808"
     },
     {
       "date": "Feb 2026",
